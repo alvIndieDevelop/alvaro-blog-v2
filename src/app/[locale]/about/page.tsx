@@ -1,29 +1,4 @@
-import type { Metadata } from "next";
-import { getTranslations } from "next-intl/server";
-import AboutHero from "@/components/sections/about/hero";
-import { SkillTreeSection } from "@/components/sections/about/skill-tree/section";
-
-export async function generateMetadata({
-  params,
-}: {
-  params: Promise<{ locale: string }>;
-}): Promise<Metadata> {
-  const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: "about" });
-  
-  return {
-    title: t("title"),
-    description: t("description"),
-  };
-}
-
-export default async function AboutPage() {
-  return (
-    <div className="flex-1">
-      <AboutHero />
-      <div className="container mx-auto px-4 py-12 space-y-12">
-        <SkillTreeSection />
-      </div>
-    </div>
-  );
-}
+import {OsPage,sectionMetadata,type LocaleParams} from "../os/OsPage";
+export const revalidate=21600;
+export async function generateMetadata({params}:LocaleParams){const {locale}=await params;return sectionMetadata(locale,"profile","/about");}
+export default async function Page({params}:LocaleParams){const {locale}=await params;return <OsPage locale={locale} app="profile" path="/about"/>;}

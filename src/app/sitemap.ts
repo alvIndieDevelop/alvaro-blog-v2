@@ -1,50 +1,13 @@
-import { MetadataRoute } from "next";
-import { getAllSlugs } from "@/lib/blog";
-
-const BASE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL || "https://alvaropenuela.com";
-
+import type {MetadataRoute} from "next";
+import {getAllPosts} from "@/lib/blog";
+import {getAllTales} from "@/lib/tavern";
+import {SITE_URL} from "@/lib/site";
 export default function sitemap(): MetadataRoute.Sitemap {
-  const blogSlugs = getAllSlugs();
-
-  const blogUrls = blogSlugs.map((slug) => ({
-    url: `${BASE_URL}/blog/${slug}`,
-    lastModified: new Date(),
-    changeFrequency: "weekly" as const,
-    priority: 0.7,
-  }));
-
-  return [
-    {
-      url: BASE_URL,
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 1,
-    },
-    {
-      url: `${BASE_URL}/about`,
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
-      url: `${BASE_URL}/blog`,
-      lastModified: new Date(),
-      changeFrequency: "weekly",
-      priority: 0.9,
-    },
-    {
-      url: `${BASE_URL}/projects`,
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
-      url: `${BASE_URL}/services`,
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    ...blogUrls,
-  ];
+ const pages=["","/about","/projects","/blog","/shop","/team","/lab","/terminal"];
+ const projects=["neon-rift","violet-core","psychohub","field-os"];
+ return ["en","es"].flatMap(locale=>[
+ ...pages.map(path=>({url:SITE_URL+"/"+locale+path,changeFrequency:"monthly" as const,priority:path===""?1:0.8})),
+ ...projects.map(id=>({url:SITE_URL+"/"+locale+"/projects/"+id,changeFrequency:"monthly" as const,priority:.7})),
+ ...[...getAllPosts(locale),...getAllTales(locale)].filter((p,i,list)=>p.isTranslated&&list.findIndex(x=>x.slug===p.slug)===i).map(p=>({url:SITE_URL+"/"+locale+"/blog/"+p.slug,lastModified:new Date(p.date),changeFrequency:"monthly" as const,priority:.7}))
+ ]);
 }

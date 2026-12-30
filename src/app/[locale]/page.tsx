@@ -1,18 +1,8 @@
-import Hero from "@/components/sections/Hero";
-import Projects from "@/components/sections/projects";
-import { getFeaturedProjects } from "@/lib/repositories";
-
-// ISR: Revalidate every 6 hours
-export const revalidate = 21600;
-
-export default async function HomePage() {
-  // Fetch featured projects from GitHub and Bitbucket
-  const projects = await getFeaturedProjects(6);
-
-  return (
-    <>
-      <Hero />
-      <Projects projects={projects} />
-    </>
-  );
-}
+import type {Metadata} from "next";
+import CrtDesktop from "./os-3d/CrtDesktop";
+import {loadOsData} from "@/lib/os-content";
+import "./os/os.css";
+import "./os-3d/os-crt.css";
+export const revalidate=21600;
+export async function generateMetadata({params}:{params:Promise<{locale:string}>}):Promise<Metadata>{const {locale}=await params;return {title:locale==="es"?"Álvaro Martín Caballero · ALVINDIE_OS":"Alvaro Martin Caballero · ALVINDIE_OS",alternates:{canonical:"/"+locale,languages:{en:"/en",es:"/es","x-default":"/en"}}};}
+export default async function HomePage({params}:{params:Promise<{locale:string}>}){const {locale}=await params;const data=await loadOsData(locale);return <CrtDesktop base={"/"+locale} data={data}/>;}

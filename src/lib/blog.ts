@@ -238,3 +238,12 @@ export function getAllSlugs(): string[] {
 
   return Array.from(slugs);
 }
+
+/** Keep the article title as the single top-level heading; do not edit the source MDX. */
+export function articleBody(content: string, title: string): string {
+  const match=content.match(/^\s*#\s+([^\r\n]+)\r?\n/);
+  if(!match)return content;
+  const normalize=(value:string)=>value.trim().toLocaleLowerCase();
+  if(normalize(match[1])===normalize(title))return content.slice(match[0].length);
+  return content.replace(/^\s*#\s+/, "## ");
+}

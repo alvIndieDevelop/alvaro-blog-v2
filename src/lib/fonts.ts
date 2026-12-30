@@ -1,5 +1,4 @@
 import { Inter, JetBrains_Mono } from "next/font/google";
-import localFont from "next/font/local";
 
 // Modern body font - Inter
 export const inter = Inter({
@@ -23,7 +22,7 @@ export const cinzel = Cinzel({
   subsets: ["latin"],
   display: "swap",
   variable: "--font-display",
-  weight: ["400", "500", "600", "700"],
+  weight: "variable",
 });
 
 // Export all font variables for use in layout

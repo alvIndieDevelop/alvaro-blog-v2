@@ -32,9 +32,9 @@ export interface Realm {
 export const realms: Record<RealmId, Realm> = {
   sanctum: {
     id: 'sanctum',
-    name: 'The Sanctum',
+    name: 'Home',
     title: 'Home',
-    description: 'The central hub - your personal castle and headquarters',
+    description: 'Portfolio home and overview',
     icon: Castle,
     path: '/',
     colors: {
@@ -48,7 +48,7 @@ export const realms: Record<RealmId, Realm> = {
   },
   forge: {
     id: 'forge',
-    name: 'The Forge',
+    name: 'Projects',
     title: 'Professional',
     description: 'Professional work, career, and services',
     icon: Hammer,
@@ -64,7 +64,7 @@ export const realms: Record<RealmId, Realm> = {
   },
   workshop: {
     id: 'workshop',
-    name: 'The Workshop',
+    name: 'Lab',
     title: 'Creative',
     description: 'Game development, creative projects, and experiments',
     icon: Gamepad2,
@@ -80,7 +80,7 @@ export const realms: Record<RealmId, Realm> = {
   },
   tavern: {
     id: 'tavern',
-    name: 'The Tavern',
+    name: 'Stories',
     title: 'Personal',
     description: 'Personal life, hobbies, and community',
     icon: Beer,
@@ -96,7 +96,7 @@ export const realms: Record<RealmId, Realm> = {
   },
   library: {
     id: 'library',
-    name: 'The Library',
+    name: 'Blog',
     title: 'Knowledge',
     description: 'Technical blog, tutorials, and ideas',
     icon: Library,
@@ -112,9 +112,9 @@ export const realms: Record<RealmId, Realm> = {
   },
   map: {
     id: 'map',
-    name: 'The Map',
+    name: 'Site map',
     title: 'Explore',
-    description: 'Visual overview of all realms',
+    description: 'Visual overview of all sections',
     icon: Map,
     path: '/map',
     colors: {

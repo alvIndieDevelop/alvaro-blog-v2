@@ -1,10 +1,9 @@
 import type { Metadata } from "next";
+import {SITE_URL,isPrivatePreview} from "@/lib/site";
 import { notFound } from "next/navigation";
 import { NextIntlClientProvider } from "next-intl";
-import { getMessages, getTranslations } from "next-intl/server";
+import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
 import { ThemeProvider } from "next-themes";
-import Header from "@/components/layouts/Header";
-import Footer from "@/components/layouts/Footer";
 import { Toaster } from "@/components/ui/toaster";
 import { inter, fontVariables } from "@/lib/fonts";
 import { routing, type Locale } from "@/i18n/routing";
@@ -25,10 +24,10 @@ export async function generateMetadata({
   const t = await getTranslations({ locale, namespace: "metadata" });
 
   return {
-    metadataBase: new URL("https://alvaro-blog.netlify.app"),
+    metadataBase: new URL(SITE_URL),
     title: {
       default: t("title"),
-      template: `%s | ${locale === "es" ? "El Santuario de Alvaro" : "Alvaro's Sanctum"}`,
+      template: "%s | ALVINDIE_OS",
     },
     description: t("description"),
     keywords: t("keywords").split(", "),
@@ -37,8 +36,7 @@ export async function generateMetadata({
     openGraph: {
       type: "website",
       locale: locale === "es" ? "es_ES" : "en_US",
-      url: "https://alvaro-blog.netlify.app",
-      siteName: locale === "es" ? "El Santuario de Alvaro" : "Alvaro's Sanctum",
+      siteName: "ALVINDIE_OS",
       title: t("title"),
       description: t("description"),
     },
@@ -47,20 +45,14 @@ export async function generateMetadata({
       title: "Alvaro Martin Caballero",
       description:
         locale === "es"
-          ? "Desarrollador Indie | Mago Full-Stack | Artesano de Juegos"
-          : "Indie Developer | Full-Stack Mage | Game Crafter",
+          ? "Desarrollador full-stack | Software y videojuegos"
+          : "Full-stack developer | Software and games",
     },
     robots: {
-      index: true,
-      follow: true,
+      index: !isPrivatePreview,
+      follow: !isPrivatePreview,
     },
-    alternates: {
-      canonical: locale === "en" ? "/" : `/${locale}`,
-      languages: {
-        en: "/",
-        es: "/es",
-      },
-    },
+
   };
 }
 
@@ -78,8 +70,9 @@ export default async function LocaleLayout({
     notFound();
   }
 
-  // Get messages for the current locale
-  const messages = await getMessages();
+  // Bind the locale for static rendering.
+  setRequestLocale(locale);
+  const messages = await getMessages({locale});
 
   return (
     <html lang={locale} suppressHydrationWarning className={fontVariables}>
@@ -95,9 +88,7 @@ export default async function LocaleLayout({
             <div className="fixed inset-0 -z-10 bg-void bg-grid-pattern" />
 
             <div className="relative flex min-h-screen flex-col">
-              <Header />
               <main className="flex-1">{children}</main>
-              <Footer />
             </div>
             <Toaster />
           </ThemeProvider>

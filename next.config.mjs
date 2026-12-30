@@ -7,6 +7,20 @@ const withNextIntl = createNextIntlPlugin("./src/i18n/request.ts");
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
+  // Legacy public URLs redirect before React streams any UI.
+  async redirects() {
+    const mappings = [
+      ["/forge", "/projects"], ["/library", "/blog"], ["/library/:slug", "/blog/:slug"],
+      ["/workshop", "/lab"], ["/tavern", "/blog"], ["/tavern/tales/:slug", "/blog/:slug"],
+      ["/services", "/about"], ["/map", ""], ["/redisenio", ""], ["/os", "/web"], ["/os-3d", ""],
+    ];
+    return mappings.map(([source, destination]) => ({
+      source: "/:locale(en|es)" + source,
+      destination: "/:locale" + destination,
+      permanent: true,
+    }));
+  },
+
   // Enable MDX pages
   pageExtensions: ["js", "jsx", "md", "mdx", "ts", "tsx"],
   images: {

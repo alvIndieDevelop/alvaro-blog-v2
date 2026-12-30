@@ -7,10 +7,10 @@ export const routing = defineRouting({
   // Used when no locale matches
   defaultLocale: "en",
 
-  // Only add locale prefix for non-default locales
-  // English: /about, /forge, /blog
+  // Explicit locale prefixes, including the default locale
+  // English: /en/about, /en/forge, /en/blog
   // Spanish: /es/about, /es/forge, /es/blog
-  localePrefix: "as-needed",
+  localePrefix: "always",
 });
 
 // Type for supported locales

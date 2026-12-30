@@ -26,7 +26,7 @@ export default function Footer() {
             </div>
             <span className="font-display text-sm">
               <span className="text-gold">Alvaro</span>
-              <span className="text-muted-foreground">'s Sanctum</span>
+              <span className="text-muted-foreground"> · Studio</span>
             </span>
           </Link>
 

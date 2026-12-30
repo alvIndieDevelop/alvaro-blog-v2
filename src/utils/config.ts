@@ -4,7 +4,7 @@ const options = {
       DEFAULT_TITLE: "Alvaro Martin Caballero - Developer, Writer, Creator",
       DEFAULT_DESCRIPTION:
         "Personal portfolio, blog, and digital products by Your Name. Discover my projects, read my thoughts, and explore my digital creations.",
-      DEFAULT_URL: "https://alvaro-blog.netlify.app/",
+      DEFAULT_URL: "https://blog.alvaroindie.dev/",
     },
   },
   NOTION: {

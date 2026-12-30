@@ -912,3 +912,6 @@ body {
     hsl(var(--void)) 100%
   );
 }
+
+/* ALVINDIE_OS shared loading and recovery state */
+.os-system-state{min-height:100dvh;background:#131a13;color:#d8e3d0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:16px;padding:24px;font-family:var(--font-mono,monospace)}.os-system-state span{color:#aee1a5;letter-spacing:.12em}.os-system-state h1{font-size:clamp(24px,4vw,40px);color:#e9dfc6}.os-system-state a,.os-system-state button{border:1px solid #849e77;padding:12px 18px;color:#e2f1d9;background:#233523}.os-system-state a:focus-visible,.os-system-state button:focus-visible{outline:2px solid #cce3b9}

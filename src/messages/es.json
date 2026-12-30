@@ -20,56 +20,56 @@
   },
   "navigation": {
     "about": "Sobre Mí",
-    "forge": "La Forja",
-    "workshop": "El Taller",
-    "tavern": "La Taberna",
-    "library": "La Biblioteca",
-    "map": "Mapa del Reino",
+    "forge": "Proyectos",
+    "workshop": "Laboratorio",
+    "tavern": "Historias",
+    "library": "Blog",
+    "map": "Mapa del sitio",
     "github": "GitHub"
   },
   "hero": {
-    "welcome": "═══ Bienvenido, Viajero ═══",
+    "welcome": "═══ Bienvenido ═══",
     "title": "Alvaro Martin",
     "subtitle": "Desarrollador Indie",
     "level": "NVL 7",
-    "role1": "Mago Full-Stack",
-    "role2": "Artesano de Juegos",
-    "role3": "Escriba del Conocimiento",
-    "description": "Creando experiencias digitales en la intersección de <web>desarrollo web</web>, <games>juegos indie</games> y <tech>tecnología creativa</tech>. Actualmente en una misión para construir herramientas que empoderen a otros desarrolladores.",
-    "viewQuests": "Ver Misiones",
-    "characterInfo": "Info del Personaje",
-    "readScrolls": "Leer Pergaminos"
+    "role1": "Desarrollo full-stack",
+    "role2": "Desarrollo de videojuegos",
+    "role3": "Creación de contenido",
+    "description": "Creando experiencias digitales mediante <web>desarrollo web</web>, <games>juegos indie</games> y <tech>tecnología creativa</tech>. Construyo herramientas para otros desarrolladores.",
+    "viewQuests": "Ver proyectos",
+    "characterInfo": "Sobre mí",
+    "readScrolls": "Leer blog"
   },
   "realms": {
     "sanctum": {
-      "name": "El Santuario",
+      "name": "Inicio",
       "title": "Inicio",
-      "description": "El centro principal - tu castillo personal y cuartel general"
+      "description": "Inicio y resumen del portafolio"
     },
     "forge": {
-      "name": "La Forja",
+      "name": "Proyectos",
       "title": "Profesional",
       "description": "Trabajo profesional, carrera y servicios"
     },
     "workshop": {
-      "name": "El Taller",
+      "name": "Laboratorio",
       "title": "Creativo",
       "description": "Desarrollo de juegos, proyectos creativos y experimentos"
     },
     "tavern": {
-      "name": "La Taberna",
+      "name": "Historias",
       "title": "Personal",
       "description": "Vida personal, hobbies y comunidad"
     },
     "library": {
-      "name": "La Biblioteca",
+      "name": "Blog",
       "title": "Conocimiento",
       "description": "Blog técnico, tutoriales e ideas"
     },
     "map": {
-      "name": "El Mapa",
+      "name": "Mapa del sitio",
       "title": "Explorar",
-      "description": "Vista general de todos los reinos"
+      "description": "Vista general de todas las secciones"
     }
   },
   "footer": {
@@ -77,27 +77,27 @@
     "tagline": "El código es mi oficio, los juegos mi pasión"
   },
   "projects": {
-    "title": "Registro de Misiones",
-    "subtitle": "Misiones Destacadas",
-    "description": "Artefactos forjados en los fuegos de la creatividad",
-    "viewAll": "Ver Todas las Misiones",
+    "title": "Proyectos",
+    "subtitle": "Proyectos destacados",
+    "description": "Software, videojuegos y herramientas desarrolladas",
+    "viewAll": "Ver todos los proyectos",
     "difficulty": "Dificultad",
     "xpReward": "Recompensa XP",
     "technologies": "Tecnologías",
-    "viewProject": "Ver Misión",
+    "viewProject": "Ver proyecto",
     "viewCode": "Ver Código",
-    "noProjects": "No hay misiones disponibles",
+    "noProjects": "No hay proyectos disponibles",
     "completedTitle": "Logros",
     "completedAccent": "Completados",
-    "chronicle": "Una crónica de misiones conquistadas y artefactos creados a lo largo de mi viaje.",
-    "questsLabel": "Misiones",
+    "chronicle": "Proyectos y aprendizajes a lo largo de mi experiencia.",
+    "questsLabel": "Proyectos",
     "xpLabel": "XP",
-    "moreQuests": "Más misiones están siendo emprendidas..."
+    "moreQuests": "Más proyectos en preparación..."
   },
   "about": {
     "title": "Sobre Mí",
-    "pageTitle": "Hoja de Personaje",
-    "subtitle": "El Desarrollador Errante",
+    "pageTitle": "Perfil profesional",
+    "subtitle": "Desarrollador full-stack",
     "description": "Conoce más sobre mi viaje, habilidades y experiencia en desarrollo de software.",
     "stats": {
       "level": "Nivel",
@@ -115,9 +115,9 @@
     }
   },
   "profile": {
-    "characterSheet": "Hoja de Personaje",
+    "characterSheet": "Perfil profesional",
     "baseStats": "Estadísticas Base",
-    "characterLore": "═══ Historia del Personaje ═══",
+    "characterLore": "═══ Trayectoria ═══",
     "backstory": "Historia",
     "backstoryText": "Mi viaje comenzó en 2019, cuando descubrí por primera vez la magia de convertir ideas en realidad digital. Desde entonces, he estado en una misión para dominar el arte del desarrollo de software, creando experiencias que combinan creatividad con excelencia técnica. Cada proyecto es una nueva aventura, cada bug un rompecabezas por resolver.",
     "specializations": "Especializaciones",
@@ -127,12 +127,12 @@
     "gameDevTech": "Unity, Godot, C#",
     "cloudArch": "Arquitectura Cloud",
     "cloudArchTech": "AWS, Serverless",
-    "currentQuest": "Misión Actual",
-    "currentQuestText": "Construyendo soluciones innovadoras en <company>IntechIdeas</company> como Desarrollador de Software Senior, mientras persigo mis sueños de desarrollo de juegos indie. ¿El objetivo? Crear experiencias que importen y herramientas que empoderen a otros.",
+    "currentQuest": "Proyectos actuales",
+    "currentQuestText": "Construyo proyectos propios de software, videojuegos y experimentos con IA en <company>Alvindie Studio</company>. Mi objetivo es crear experiencias útiles y herramientas para otros desarrolladores.",
     "philosophy": "Filosofía",
     "philosophyQuote": "El código es mi oficio, los juegos mi pasión, y cada proyecto es una aventura esperando desplegarse.",
     "jobTitle": "Desarrollador de Software Senior",
-    "affiliations": "🏢 IntechIdeas • 🎮 Gremio IndieDev"
+    "affiliations": "Alvindie Studio · Indie Develop"
   },
   "skillTree": {
     "badge": "Habilidades",
@@ -141,18 +141,18 @@
     "description": "Explora mis habilidades técnicas y experiencia visualizadas como un árbol de habilidades RPG. Cada habilidad ha sido perfeccionada a través de incontables misiones y desafíos."
   },
   "forge": {
-    "title": "La Forja",
+    "title": "Proyectos",
     "pageTitle": "Trabajo Profesional",
     "badge": "Portafolio Profesional",
-    "heroTitle": "La",
-    "heroAccent": "Forja",
-    "heroDescription": "Donde las ideas se forjan en realidad. Proyectos profesionales creados con precisión, dedicación y experiencia.",
+    "heroTitle": "Mis",
+    "heroAccent": "Proyectos",
+    "heroDescription": "Proyectos de software, desarrollo profesional y herramientas.",
     "projectsLabel": "Proyectos",
     "totalXpLabel": "XP Total",
-    "sectionTitle": "Creaciones Forjadas",
+    "sectionTitle": "Proyectos publicados",
     "servicesTitle": "Servicios Ofrecidos",
-    "loadingProjects": "Cargando proyectos de la forja...",
-    "ctaTitle": "¿Listo para Forjar Algo Grandioso?",
+    "loadingProjects": "Cargando proyectos...",
+    "ctaTitle": "¿Tienes un proyecto en mente?",
     "ctaDescription": "Hablemos de tu proyecto y hagamos realidad tus ideas.",
     "services": {
       "webDev": {
@@ -170,12 +170,12 @@
     }
   },
   "workshop": {
-    "title": "El Taller",
+    "title": "Laboratorio",
     "pageTitle": "Proyectos Creativos",
     "badge": "Laboratorio Creativo",
-    "heroTitle": "El",
-    "heroAccent": "Taller",
-    "heroDescription": "Donde la imaginación toma forma. Desarrollo de juegos, experimentos creativos y proyectos de pasión.",
+    "heroTitle": "Mi",
+    "heroAccent": "Laboratorio",
+    "heroDescription": "Videojuegos, experimentos creativos y prototipos.",
     "sectionTitle": "Experimentos Actuales",
     "comingSoon": "Proyectos creativos próximamente...",
     "gameDev": "Desarrollo de Juegos",
@@ -183,83 +183,103 @@
     "tools": "Herramientas"
   },
   "tavern": {
-    "title": "La Taberna",
+    "title": "Historias",
     "pageTitle": "Historias Personales",
     "badge": "Espacio Personal",
-    "heroTitle": "La",
-    "heroAccent": "Taberna",
-    "heroDescription": "Toma asiento y quédate un rato. Historias personales, hobbies y aventuras de vida.",
-    "sectionTitle": "Historias del Camino",
-    "noTales": "Aún no hay historias que contar...",
+    "heroTitle": "Mis",
+    "heroAccent": "Historias",
+    "heroDescription": "Reflexiones personales, aficiones y experiencias.",
+    "sectionTitle": "Historias recientes",
+    "noTales": "Aún no hay historias publicadas...",
     "readMore": "Leer Historia"
   },
   "library": {
-    "title": "La Biblioteca",
-    "pageTitle": "Archivo de Conocimiento",
-    "badge": "Archivo de Conocimiento",
-    "heroTitle": "La",
-    "heroAccent": "Biblioteca",
-    "heroDescription": "Pergaminos antiguos de sabiduría, tutoriales y conocimientos reunidos de incontables misiones a través de los reinos de la tecnología.",
-    "sectionTitle": "Pergaminos Recientes",
-    "noScrolls": "Aún no hay pergaminos disponibles...",
-    "readScroll": "Leer el pergamino",
-    "scrollsLabel": "Pergaminos",
-    "domainsLabel": "Dominios",
-    "knowledgeDomains": "Dominios del Conocimiento",
+    "title": "Blog",
+    "pageTitle": "Blog técnico",
+    "badge": "Blog técnico",
+    "heroTitle": "Mi",
+    "heroAccent": "Blog",
+    "heroDescription": "Artículos, notas técnicas, tutoriales y devlogs sobre software y videojuegos.",
+    "sectionTitle": "Artículos recientes",
+    "noScrolls": "Aún no hay artículos disponibles...",
+    "readScroll": "Leer artículo",
+    "scrollsLabel": "Artículos",
+    "domainsLabel": "Categorías",
+    "knowledgeDomains": "Categorías",
     "archiveEmpty": "El archivo está vacío...",
-    "newScrollsWritten": "Se están escribiendo nuevos pergaminos. ¡Vuelve pronto!",
+    "newScrollsWritten": "Nuevos artículos en preparación. ¡Vuelve pronto!",
     "contentTypes": "Tipos de Contenido",
-    "scrollsType": "Pergaminos",
+    "scrollsType": "Artículos",
     "scrollsTypeDesc": "Publicaciones y artículos regulares",
-    "tomesType": "Tomos",
+    "tomesType": "Guías",
     "tomesTypeDesc": "Guías y tutoriales en profundidad",
     "ideasType": "Ideas",
     "ideasTypeDesc": "Conceptos y exploraciones",
     "comingSoon": "Próximamente",
-    "latestDiscovery": "Último Descubrimiento",
-    "scrollsPreserved": "{count} pergamino preservado en el archivo",
-    "scrollsPreservedPlural": "{count} pergaminos preservados en el archivo",
+    "latestDiscovery": "Última publicación",
+    "scrollsPreserved": "{count} artículo publicado",
+    "scrollsPreservedPlural": "{count} artículos publicados",
     "knowledgeGrows": "El conocimiento crece con cada día que pasa..."
   },
   "map": {
-    "title": "Mapa del Reino",
-    "pageTitle": "Explora los Reinos",
-    "badge": "Navegador de Reinos",
-    "heroTitle": "El",
-    "heroAccent": "Mapa",
-    "heroDescription": "Explora los reinos interconectados de mi mundo. Cada área guarda tesoros únicos e historias esperando ser descubiertas.",
-    "chooseDestination": "Elige tu destino",
-    "enterRealm": "Entrar al Reino",
-    "realmLegend": "Leyenda de Reinos",
+    "title": "Mapa del sitio",
+    "pageTitle": "Mapa del sitio",
+    "badge": "Navegación",
+    "heroTitle": "Mapa del",
+    "heroAccent": "sitio",
+    "heroDescription": "Explora las secciones del portafolio y el blog.",
+    "chooseDestination": "Elige una sección",
+    "enterRealm": "Abrir sección",
+    "realmLegend": "Secciones",
     "journeyQuote": "Todo viaje comienza con un solo paso...",
-    "sanctumTagline": "El centro de todas las aventuras",
-    "forgeTagline": "Donde se forja el trabajo profesional",
+    "sanctumTagline": "Inicio y resumen",
+    "forgeTagline": "Proyectos profesionales",
     "workshopTagline": "Experimentos creativos y juegos",
     "tavernTagline": "Historias personales y hobbies",
     "libraryTagline": "Conocimiento y tutoriales",
-    "sanctumFeatures": ["Vista del Personaje", "Actividad Reciente", "Navegación Rápida"],
-    "forgeFeatures": ["Proyectos de Clientes", "Servicios", "Línea de Carrera"],
-    "workshopFeatures": ["Desarrollo de Juegos", "Proyectos Secundarios", "Game Jams"],
-    "tavernFeatures": ["Actualizaciones de Vida", "Hobbies", "Favoritos"],
-    "libraryFeatures": ["Blog Técnico", "Guías", "Ideas"]
+    "sanctumFeatures": [
+      "Vista del Personaje",
+      "Actividad Reciente",
+      "Navegación Rápida"
+    ],
+    "forgeFeatures": [
+      "Proyectos de Clientes",
+      "Servicios",
+      "Línea de Carrera"
+    ],
+    "workshopFeatures": [
+      "Desarrollo de Juegos",
+      "Proyectos Secundarios",
+      "Game Jams"
+    ],
+    "tavernFeatures": [
+      "Actualizaciones de Vida",
+      "Hobbies",
+      "Favoritos"
+    ],
+    "libraryFeatures": [
+      "Blog Técnico",
+      "Guías",
+      "Ideas"
+    ]
   },
   "blog": {
-    "title": "Pergaminos Antiguos",
-    "subtitle": "Conocimiento de la Biblioteca",
+    "title": "Blog",
+    "subtitle": "Artículos y notas técnicas",
     "readingTime": "{minutes} min de lectura",
     "publishedOn": "Publicado el {date}",
     "tags": "Etiquetas",
-    "noPosts": "No hay pergaminos disponibles",
+    "noPosts": "No hay artículos disponibles",
     "notTranslated": "Este contenido aún no está disponible en tu idioma. Mostrando la versión en inglés."
   },
   "services": {
     "title": "Servicios",
     "subtitle": "Cómo Puedo Ayudar",
-    "description": "Servicios profesionales ofrecidos en La Forja",
-    "contactCta": "Iniciar una Misión Juntos"
+    "description": "Servicios profesionales de desarrollo de software",
+    "contactCta": "Hablemos de tu proyecto"
   },
   "contact": {
-    "title": "Enviar un Cuervo",
+    "title": "Contacto",
     "subtitle": "Ponte en Contacto",
     "name": "Tu Nombre",
     "email": "Tu Email",
@@ -271,8 +291,8 @@
   },
   "metadata": {
     "title": "Alvaro Martin Caballero - Desarrollador Indie",
-    "titleTemplate": "{page} | El Santuario de Alvaro",
-    "description": "Bienvenido al Santuario. Explora mis misiones, lee pergaminos antiguos y descubre los artefactos que he creado en mi viaje como desarrollador indie.",
+    "titleTemplate": "{page} | ALVINDIE_OS",
+    "description": "Portafolio y blog de Álvaro Martín Caballero. Software, videojuegos, inteligencia artificial y recursos para desarrolladores.",
     "keywords": "desarrollador, portafolio, blog, nextjs, react, typescript, desarrollador indie, desarrollador de juegos"
   },
   "language": {

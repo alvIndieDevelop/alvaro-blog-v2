@@ -7,7 +7,7 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { Button } from "../ui/button";
 import { LanguageSwitcher } from "../ui/language-switcher";
-import { Menu, X, Sun, Moon, Github, Sword, Map, User } from "lucide-react";
+import { Menu, X, Sun, Moon, Github, Sword, Map, User, Terminal } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { realms, type RealmId } from "@/lib/realms";
 import { cn } from "@/lib/utils";
@@ -57,6 +57,7 @@ export default function Header() {
   // Navigation items with realm mapping
   const navigation = [
     { name: t("about"), href: "/about", icon: User, realm: null },
+    { name: "Terminal", href: "/terminal", icon: Terminal, realm: null },
     {
       name: t("forge"),
       href: "/forge",
@@ -111,12 +112,12 @@ export default function Header() {
           </motion.div>
           <span className="hidden sm:inline">
             <span className="text-gold">Alvaro</span>
-            <span className="text-muted-foreground">'s Sanctum</span>
+            <span className="text-muted-foreground"> · Studio</span>
           </span>
         </Link>
 
         {/* Desktop Navigation */}
-        <div className="hidden md:flex md:items-center md:gap-1">
+        <div className="hidden lg:flex lg:items-center lg:gap-1">
           {navigation.map((item) => {
             const Icon = item.icon;
             const isActive = isPathActive(item.href);
@@ -204,7 +205,7 @@ export default function Header() {
         </div>
 
         {/* Mobile Navigation */}
-        <div className="flex items-center gap-2 md:hidden">
+        <div className="flex items-center gap-2 lg:hidden">
           <LanguageSwitcher variant="minimal" />
           <Button
             variant="ghost"
@@ -234,7 +235,7 @@ export default function Header() {
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.2 }}
-            className="border-t border-gold/10 bg-void-surface md:hidden"
+            className="border-t border-gold/10 bg-void-surface lg:hidden"
           >
             <div className="container mx-auto px-4 py-4 space-y-1">
               {navigation.map((item, index) => {
