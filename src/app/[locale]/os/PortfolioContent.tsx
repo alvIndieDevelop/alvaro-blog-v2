@@ -2,6 +2,7 @@
 import Image from "next/image";
 import {useRef,useState,type CSSProperties,type MouseEvent} from "react";
 import {ArrowLeft,ArrowUpRight,ChevronLeft,ChevronRight,FolderOpen,Search,Terminal,CheckCircle2,Play,CalendarDays,Code2,Layers,ExternalLink} from "lucide-react";
+import {archiveProduct as archive} from "@/lib/archive-product";
 import type {OsData,OsProject,ProjectVisual} from "./content-types";
 
 type Lang=(es:string,en:string)=>string;
@@ -21,10 +22,10 @@ function Gallery({p,T}:{p:OsProject;T:Lang}){
   {visuals.length>1&&<div className="portfolio-thumbs">{visuals.map((v,i)=><button key={v.src} type="button" aria-pressed={index===i} aria-label={v.label} onClick={()=>setIndex(i)}><Visual visual={v} name={p.name}/><span>{i+1}</span></button>)}</div>}
  </section>;
 }
-function ProjectDemo({demo,T,base}:{demo:NonNullable<NonNullable<OsProject["caseStudy"]>["demo"]>;T:Lang;base:string}){
+function ProjectDemo({demo,T}:{demo:NonNullable<NonNullable<OsProject["caseStudy"]>["demo"]>;T:Lang}){
  const [slot,setSlot]=useState("10:00");const [modality,setModality]=useState("online");const [booking,setBooking]=useState<"select"|"pending"|"confirmed">("select");
  const [step,setStep]=useState(0);const [answer,setAnswer]=useState<number|null>(null);const [cli,setCli]=useState<"react"|"next">("react");
- if(demo==="field")return <section className="portfolio-demo"><div className="portfolio-section-head"><h3>{T("Experiencia en vivo","Live experience")}</h3><span>CRT / WEB</span></div><p>{T("Explora el concepto del escritorio CRT implementado en este mismo portafolio. La plantilla independiente todavía no está a la venta.","Explore the CRT desktop concept implemented in this portfolio. The independent template is not for sale yet.")}</p><a href={base} className="portfolio-primary">{T("Explorar ALVINDIE_OS","Explore ALVINDIE_OS")} <ExternalLink size={14}/></a></section>;
+ if(demo==="archive")return <section className="portfolio-demo"><div className="portfolio-section-head"><h3>{T("Prueba Archive","Try Archive")}</h3><span>v{archive.version} / WEB</span></div><p>{T("Explora la oficina, las ventanas y las vistas alternativas en la demo real. La plantilla completa está disponible en Gumroad.","Explore the office, windows and alternative views in the real demo. The full template is available on Gumroad.")}</p><div className="portfolio-detail-actions"><a href={archive.demoUrl} target="_blank" rel="noopener noreferrer" className="portfolio-primary">{T("Abrir demo","Open demo")} <ExternalLink size={14}/></a><a href={archive.productUrl} target="_blank" rel="noopener noreferrer" className="portfolio-outline">{T("Comprar en Gumroad","Buy on Gumroad")} <ExternalLink size={14}/></a></div></section>;
  return <section className="portfolio-demo" aria-label={T("Ejemplo interactivo","Interactive example")}><div className="portfolio-section-head"><h3><Play size={16}/>{T("Ejemplo interactivo","Interactive example")}</h3><span>{T("SIMULACIÓN LOCAL","LOCAL SIMULATION")}</span></div>
  <p>{T("Demostración ilustrativa de esta funcionalidad. No está conectada al servicio real, no guarda datos ni realiza solicitudes.","Illustrative demo of this functionality. It is not connected to the real service and does not store data or send requests.")}</p>
  {demo==="booking"&&<div className="portfolio-booking">
@@ -62,7 +63,7 @@ export default function PortfolioContent({data,base,initialSelected}:{data:OsDat
  {cs?<><Gallery key={project.id} p={project} T={T}/><section className="portfolio-case-grid"><article><span>{T("01 / PROBLEMA","01 / PROBLEM")}</span><h3>{T("Qué resuelve","What it solves")}</h3><p>{cs.problem}</p></article><article><span>{T("02 / CONTRIBUCIÓN","02 / CONTRIBUTION")}</span><h3>{T("Mi trabajo","My work")}</h3><p>{cs.contribution}</p></article><article><span>{T("03 / ESTADO REAL","03 / REAL STATUS")}</span><h3>{T("Resultado actual","Current outcome")}</h3><p>{cs.outcome}</p></article></section>
  <section className="portfolio-features"><h3>{T("Funciones principales","Key features")}</h3><ul>{cs.features.map(f=><li key={f}><CheckCircle2 size={17}/>{f}</li>)}</ul></section>
  <section className="portfolio-tools"><h3>{T("Herramientas y tecnologías","Tools & technologies")}</h3><Tags tags={project.tags}/></section>
- {cs.demo&&<ProjectDemo key={project.id} demo={cs.demo} T={T} base={base}/>}
+ {cs.demo&&<ProjectDemo key={project.id} demo={cs.demo} T={T}/>}
  </>:null}
  <div className="portfolio-detail-actions"><a className="portfolio-outline" href={path(project)}>{T("Enlace directo al proyecto","Direct project link")} <ArrowUpRight size={15}/></a>{project.url&&<a className="portfolio-outline" href={project.url} target="_blank" rel="noopener noreferrer">GitHub <ArrowUpRight size={15}/></a>}{project.homepage&&<a className="portfolio-outline" href={project.homepage} target="_blank" rel="noopener noreferrer">{T("Sitio del repositorio","Repository website")} <ArrowUpRight size={15}/></a>}</div></div>}
  return <div className="portfolio-shell" ref={root}><div className="os-path"><FolderOpen size={15}/><span>{T("Mis archivos","My files")}</span><ChevronRight size={12}/><b>{T("Proyectos","Projects")}</b></div>

@@ -10,7 +10,7 @@ const nextConfig = {
   // Legacy public URLs redirect before React streams any UI.
   async redirects() {
     const mappings = [
-      ["/forge", "/projects"], ["/projects/github-:id(\\d+)", "/projects"], ["/library", "/blog"], ["/library/:slug", "/blog/:slug"],
+      ["/forge", "/projects"], ["/projects/field-os", "/projects/alvindie-archive"], ["/projects/github-:id(\\d+)", "/projects"], ["/library", "/blog"], ["/library/:slug", "/blog/:slug"],
       ["/workshop", "/lab"], ["/tavern", "/blog"], ["/tavern/tales/:slug", "/blog/:slug"],
       ["/services", "/about"], ["/map", ""], ["/redisenio", ""], ["/os", "/web"], ["/os-3d", ""],
     ];

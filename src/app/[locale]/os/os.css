@@ -157,3 +157,22 @@ body:has(.alvindie-os) .relative.flex.min-h-screen.flex-col>header,body:has(.alv
 @container (min-width:700px){.portfolio-controls{flex-direction:row;align-items:center;justify-content:space-between}.portfolio-search{flex:0 1 350px;min-width:160px}.portfolio-header p{font-size:13px}}
 @container (min-width:1000px){.portfolio-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.portfolio-card-cover .portfolio-visual{max-height:225px}}
 @container (max-width:520px){.portfolio-grid{grid-template-columns:1fr}.portfolio-gallery-main .portfolio-visual{height:250px}.portfolio-gallery-caption{align-items:flex-start;flex-direction:column}.portfolio-card-cover .portfolio-visual{max-height:240px}.portfolio-header h2{font-size:32px}.portfolio-shell{gap:11px}}
+
+/* Featured storefront product: real screenshot, clear purchase and demo paths. */
+.os-store-product{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,1fr);border:1px solid #78835e;background:#263322;overflow:hidden;gap:0;margin:10px 0 16px}
+.os-store-cover{position:relative;min-height:210px;aspect-ratio:8/5;align-self:center;background:#121c21}
+.os-store-cover img{object-fit:contain}
+.os-store-copy{min-width:0;padding:16px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:8px}
+.os-store-copy h3{margin:0;font:700 25px/1.1 var(--display);color:#e6ddc4}
+.os-store-copy p{margin:0}
+.os-store-release{color:#b8d5a6!important}
+.os-store-license{font:11px/1.5 var(--mono);color:#bcc9ab}
+.os-store-actions{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin:3px 0}
+.os-store-actions a{min-height:38px;max-width:100%;white-space:normal;text-align:left}
+.os-store-secondary{display:inline-flex;align-items:center;gap:7px;background:#30283c;border:1px solid #9279a4;color:#d5b8ef!important;font-size:12px;font-weight:700;padding:10px 11px;text-decoration:none}
+.os-store-secondary:hover{background:#483950}
+.os-store-product a:focus-visible,.os-notice a:focus-visible{outline:2px solid #d5b8ef;outline-offset:2px}
+.crt-os-stage[data-mode=webgl] .os-store-copy{padding:10px;gap:5px}
+.crt-os-stage[data-mode=webgl] .os-store-copy h3{font-size:20px}
+.crt-os-stage[data-mode=webgl] .os-store-cover{min-height:130px}
+@media(max-width:760px){.os-store-product{grid-template-columns:1fr}.os-store-copy{padding:14px}.os-store-cover{min-height:0}.os-store-actions a{min-height:44px}}
